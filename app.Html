@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Courses Dashboard</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <header>
+      <img src="assets/logo.png" alt="Logo" class="logo" />
+      <h1>Courses Dashboard</h1>
+    </header>
+
+    <main>
+      <section class="hero">
+        <img
+          src="assets/illustration.png"
+          alt="Learning Illustration"
+          class="illustration"
+        />
+        <p>Manage all your courses efficiently in one place!</p>
+      </section>
+
+      <section class="add-course">
+        <h2>Add New Course</h2>
+        <div class="input-group">
+          <input id="title" placeholder="Course title" />
+          <input id="description" placeholder="Course description" />
+          <button id="addBtn">Add Course</button>
+        </div>
+      </section>
+
+      <section class="courses-list">
+        <h2>All Courses</h2>
+        <div id="courses"></div>
+      </section>
+    </main>
+
+    <script src="app.js"></script>
+  </body>
+</html>
